@@ -1,0 +1,8 @@
+{
+  "name": "HairCritic AI",
+  "description": "A playful, real-time conversational hair stylist that rates your look and gives sassy advice using Gemini Live API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
